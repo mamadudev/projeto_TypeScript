@@ -69,15 +69,19 @@ Este é um projeto de e-commerce desenvolvido em TypeScript, com o objetivo de d
     ```  
   
 ## Estrutura do Projeto  
-  
-  projeto_TypeScript/
-├── src/
-│   ├── index.ts    
-│   ├── models/       
-│   │   ├── Produto.ts
-│   │   ├── Carrinho.ts
-│   │   └── Cliente.ts
-│   │   └── EntradaSaida.ts
-├── README.md       
-├── tsconfig.json  
-└── package.json   
+ 
+  projeto_TypeScript/  
+├── src/  
+│   ├── models/  
+│   │   ├── Carrinho.ts  
+│   │   ├── Cliente.ts  
+│   │   └── Produto.ts  
+│   ├── services/  
+│   ├── utils/  
+│   │   └── EntradaSaida.ts  
+│   └── index.ts  
+├── .gitignore  
+├── package-lock.json  
+├── package.json  
+├── README.md  
+└── tsconfig.json  
